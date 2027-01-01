@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fa-md2pdf"
+version = "0.1.0"
+description = "Markdown to PDF that finally gets Persian right: RTL, Vazirmatn, code and tables in one command."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "AmirHosein Mirzanejad" }]
+requires-python = ">=3.9"
+dependencies = ["pypandoc_binary>=1.13", "typst>=0.11"]
+keywords = ["persian", "farsi", "rtl", "markdown-to-pdf", "vazirmatn", "bidi"]
+
+[project.scripts]
+fa-md2pdf = "fa_md2pdf.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/AM-mirzanejad/fa-md2pdf"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+fa_md2pdf = ["fonts/*.ttf", "fonts/OFL.txt"]
