@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:134e4a&height=190&section=header&text=fa-md2pdf&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=مارک‌داون%20فارسی%20به%20PDF،%20درست%20و%20تمیز&descAlignY=58&descSize=17" width="100%" alt="fa-md2pdf"/>
+<img src="docs/hero.svg" width="100%" alt="fa-md2pdf"/>
 
 [![نسخه وب](https://img.shields.io/badge/▶_نسخه_وب-همین_حالا_امتحان_کن-0f766e?style=for-the-badge)](https://am-mirzanejad.github.io/fa-md2pdf/)
 [![ستاره](https://img.shields.io/github/stars/AM-mirzanejad/fa-md2pdf?style=for-the-badge&color=f59e0b)](https://github.com/AM-mirzanejad/fa-md2pdf/stargazers)
@@ -66,6 +66,6 @@ MIT. فونت وزیرمتن با مجوز SIL OFL 1.1.
 
 ساخته‌شده با ❤️ برای فارسی‌نویس‌ها · [نسخه وب](https://am-mirzanejad.github.io/fa-md2pdf/) · [English](README.md)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:134e4a,100:0f766e&height=90&section=footer" width="100%" alt=""/>
+
 
 </div>
