@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:134e4a&height=190&section=header&text=fa-md2pdf&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Markdown%20to%20PDF%20that%20finally%20gets%20Persian%20right&descAlignY=58&descSize=17" width="100%" alt="fa-md2pdf"/>
+<img src="docs/hero.svg" width="100%" alt="fa-md2pdf"/>
 
 [![Live demo](https://img.shields.io/badge/▶_Live_demo-try_it_now-0f766e?style=for-the-badge)](https://am-mirzanejad.github.io/fa-md2pdf/)
 [![GitHub stars](https://img.shields.io/github/stars/AM-mirzanejad/fa-md2pdf?style=for-the-badge&color=f59e0b)](https://github.com/AM-mirzanejad/fa-md2pdf/stargazers)
@@ -98,6 +98,6 @@ MIT. Bundled Vazirmatn font under SIL OFL 1.1.
 
 Made with ❤️ for Persian writers · [Live demo](https://am-mirzanejad.github.io/fa-md2pdf/) · [فارسی](README.fa.md)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:134e4a,100:0f766e&height=90&section=footer" width="100%" alt=""/>
+
 
 </div>
