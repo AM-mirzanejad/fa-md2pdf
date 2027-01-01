@@ -5,6 +5,8 @@
 RTL layout, Vazirmatn font, correct letter shaping, ZWNJ, mixed English
 and numbers, tables and code — in one command, fully offline.
 
+**Use it now, free, in your browser: https://am-mirzanejad.github.io/fa-md2pdf/**
+
 ```bash
 pip install fa-md2pdf
 fa-md2pdf notes.md --toc
